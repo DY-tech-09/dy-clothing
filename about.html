@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>About Us</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<style type="text/css">
+
+
+*{
+margin: 0;
+padding: 0;
+}
+
+body{
+font-family: "poppins", sans-serif;
+overflow-x: hidden;
+}
+
+.header{
+display: flex;
+justify-content: space-between;
+align-items: center;
+background-color: #191b30;
+padding: 25px;
+position: sticky;
+top: 0;
+left: 0;
+z-index: 59;
+box-shadow: 2px 2px 5px #000;
+}
+
+.header-logo{
+display: flex;
+align-items: center;
+}
+
+
+.header-logo h1{
+text-transform: uppercase;
+font-size: 28.8px;
+font-weight: 700;
+margin-left: 5px;
+color: #fff;
+margin-left: 50px;
+}
+
+.header-logo span{
+color: #0066ff;
+}
+
+.header-text{
+margin-right: 30px;
+display: inline;
+}
+
+.nav-bar{
+display: none;
+color: #fff;
+font-size: 28px;
+cursor: pointer;
+margin-right: 20px;
+}
+
+.header-text ul{
+display: inline;
+}
+
+.header-text li{
+list-style-type: none;
+display: inline;
+margin-right: 25px;
+font-size: 16px;
+font-weight: 500;
+}
+
+.header-text a{
+text-decoration: none;
+color: #fff;
+padding: 2px;
+}
+
+.header-text a:hover{
+color: #fff;
+padding: 2px;
+border-bottom: 2px solid #0066ff;
+}
+
+.header-text a.active{
+background-color: transparent;
+color: #0066ff;
+}
+
+.header-text a.active:hover{
+border: none;
+}
+
+.about-title{
+padding-top: 250px;
+text-align: center;
+background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('image/people2.jpg');
+background-size: cover;
+width: 100%;
+height: 400px;
+}
+
+.about-title h1{
+color: #fff;
+font-size: 56px;
+font-weight: 700;
+margin-bottom: 20px;
+text-shadow: 3px 3px 3px #000;
+}
+
+.about-title span{
+color: #0066ff;
+}
+
+.about-title p{
+color: #fff;
+font-size: 21px;
+margin-bottom: 40px;
+}
+
+.story{
+padding-left: 20px;
+background-color: #1a1a2e;
+height: 650px;
+width: 100%;
+padding-bottom: 50px;
+}
+
+.story-vid{
+margin-right: 20px;
+}
+
+.story-card{
+padding-right: 20px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.story-title h2{
+font-size: 40px;
+font-weight: 700px;
+color: #fff;
+text-align: center;
+padding-top: 100px;
+}
+
+.story-title p{
+color: #ccc;
+font-size: 21px;
+text-align: center;
+margin-bottom: 80px;
+}
+
+.story-text{
+width: 600px;
+}
+
+.story-text h3{
+margin-bottom: 20px;
+color: #0066ff;
+font-size: 32px;
+font-weight: 700;
+}
+
+.story-text p{
+color: #fff;
+}
+
+.team{
+background-color: #122039;
+padding: 50px 20px 50px 0px;
+width: 100%;
+}
+
+.our-team{
+display: flex;
+justify-content: space-evenly;
+}
+
+.team-title h2{
+color: #fff;
+font-size: 40px;
+font-weight: 700px;
+text-align: center;
+}
+
+.team-title p{
+color: #ccc;
+font-size: 21px;
+margin-bottom: 40px;
+text-align: center;
+}
+
+.team-card{
+width: 250px;
+height: 270px;
+background-color: #262638;
+padding-top: 20px;
+border-radius: 20px;
+box-shadow: 5px 5px 5px #000;
+}
+
+.team-card img{
+width: 120px;
+height: 120px;
+border-radius: 50%;
+border: 2px solid #0066ff;
+margin: auto 60px;
+}
+
+.team-card h2{
+color: #fff;
+font-size: 24px;
+font-weight: 700;
+margin-bottom: 10px;
+text-align: center;
+}
+
+.team-card p{
+color: #ccc;
+font-size: 18px;
+font-weight: 700;
+text-align: center;
+margin-bottom: 10px;
+}
+
+.team-card i{
+font-size: 24px;
+color: #ccc;
+margin-right: 15px;
+} 
+
+.font{
+margin-left: 90px;
+}
+
+.footer{
+padding-top: 50px;
+padding-bottom: 50px;
+background-color: #1a1a2e;
+}
+
+.footer-top{
+display: flex;
+justify-content: space-evenly;
+margin-bottom: 100px;
+}
+
+
+.footer-card h3{
+margin-bottom: 15px;
+color: #fff;
+font-size: 21px;
+font-weight: 700;
+}
+
+.footer-card span{
+border-bottom: 2px solid #0066ff;
+}
+
+.footer-card p{
+font-size: 16px;
+color: #ccc;
+width: 300px;
+margin-bottom: 20px;
+}
+
+.footer-card i{
+color: #fff;
+font-size: 21px;
+background-color: #1a1a2e;
+padding: 10px;
+}
+
+.footer-card ul{
+list-style-type: none;
+}
+
+.footer-card a{
+text-decoration: none;
+color: #ccc;
+}
+
+.footer-card a:hover{
+color: #0066ff;
+}
+
+.footer-card input{
+width: 300px;
+padding: 15px;
+background-color: #272730;
+color: #fff;
+border: none;
+border-radius: 10px;
+}
+
+.footer-card button{
+width: 330px;
+padding: 15px;
+background-color: #0066ff;
+color: #fff;
+font-size: 18px;
+font-weight: 600;
+border-radius: 25px;
+border: none;
+}
+
+.line{
+width: 80%;
+border-bottom: 1px solid #ccc;
+margin-bottom: 40px;
+margin-left: 120px;
+}
+
+.footer-down p{
+color: #ccc;
+text-align: center;
+}
+
+
+
+
+@media (max-width:768px){
+
+.header{
+padding: 10px 15px;
+}
+
+.header-logo h1{
+font-size: 22px;
+font-weight: 600;
+margin-left: 5px;
+color: #fff;
+}
+
+.nav-bar{
+display: block;
+}
+
+.header-text{
+display: none;
+position: absolute;
+top: 100%;
+left: 0;
+width: 100%;
+background-color: #191b30;
+box-shadow: 0 8px 16px rgba(0,0,0,0.4);
+padding: 15px 0;
+z-index: 100;
+margin-right: 0;
+}
+
+.header-text.active{
+display: block;
+}
+
+.header-text ul{
+display: flex;
+flex-direction: column;
+align-items: center;
+width: 100%;
+}
+
+.header-text li{
+display: block;
+margin: 12px 0;
+margin-right: 0;
+width: 100%;
+text-align: center;
+}
+
+.header-text a{
+display: block;
+padding: 8px 0;
+border-bottom: 2px solid transparent
+}
+
+.header-text a:hover{
+  border-bottom: 2px solid transparent;
+  color: #0066ff;
+}
+
+.about-title {
+padding: 100px 15px 0px;
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+width: 100%;
+height: 200px;
+}
+
+.about-title h1{
+font-size: 32px;
+margin-bottom: 10px;
+width: 95%;
+}
+
+.about-title p{
+    width: 95%;
+}
+
+.story {
+padding-bottom: 50px;
+padding-left: 15px; padding-right: 15px;
+height: 100%;
+}
+
+.story-card{
+flex-direction: column;
+align-items: center;
+}
+
+.story-title h2{
+padding-top: 50px;
+font-size: 36px;
+}
+
+.story-title p{
+padding-right: 30px;
+font-size: 16px;
+margin-bottom: 30px;
+}
+
+.story-text{
+width: 95%;
+padding-right: 20px;
+}
+
+.story-text h3{
+font-size: 26px;
+}
+
+.story-text p{
+margin-bottom: 20px;
+text-align: justify;
+}
+
+.story-vid iframe{
+height: 200px;
+width: 300px;
+}
+
+.team-title{
+    width: 95%;
+}
+
+.team-title h2{
+font-size: 36px;
+}
+
+.team-title p{
+font-size: 16px;
+width: 95%;
+}
+
+.our-team {
+flex-direction: column;
+align-items: center;
+}
+
+.team-card {
+margin-bottom: 20px;
+}
+
+.footer{
+padding-top: 50px;
+}
+
+.footer-top{
+flex-direction: column;
+margin-left: 20px;
+}
+
+.footer-card i{
+margin-bottom: 20px;
+}
+
+.footer-card ul{
+margin-bottom: 20px;
+}
+
+.footer-card input{
+  width: 86%;
+}
+
+.footer-card button{
+  width: 95%;
+}
+
+.footer-down{
+width: 95%;
+padding: 0px 15px;
+}
+
+
+.line{
+width: 95%;
+text-align: center;
+margin-left: 0px;;
+}
+
+.footer-down p{
+  width: 95%;
+}
+
+
+}
+
+</style>
+</head>
+
+<body>
+<div class="header">
+
+<div class="header-logo">
+<h1>DY<span>Clothing</span></h1>
+
+</div>
+
+<div class="nav-bar"><i class="fa-solid fa-bars"></i></div>
+
+
+<div class="header-text">
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html" class="active">About</a></li>
+<li><a href="product.html">Product</a></li>
+<li><a href="contact us.html">Contact</a></li>
+
+</ul>
+
+</div>
+
+</div>
+
+
+<div class="about">
+
+<div class="about-title">
+<h1>About <span>DY Clothings</span></h1>
+<p>Boosting Your Confidence through looks</p>
+
+</div>
+
+<div class="story">
+
+<div class="story-title">
+<h2>Our Story</h2>
+<p>Discover how DY Clothings became one of Nigeria's top clothing store</p>
+
+</div>
+
+<div class="story-card">
+
+<div class="story-text">
+
+<h3>From Vision To Victory</h3>
+<p>Founded in 2020 in Lagos, Nigeria, DY Clothings emerged from a simple yet powerful vision: to address Nigeria's textile fashion problems with innovative, 
+reliable, and trustworthy fashion solutions. Our founders, a group of passionate fashion deigners, saw the potential to transform our fashion senses 
+through more innovative fashion desigs readily available for sale all over the country.</p>
+
+<p>Over the past years, DY Clothing has grown from a small startup to a trusted name, delivering high-quality clotheings and assesories to 
+thousands of homes and businesses across Nigeria. Our commitment to excellence and reliability drives everything we do, ensuring that every design we 
+create not only solves the problem of a narrow fashion sense but also solves diversity in the textile industry</p>
+
+</div>
+
+<div class="story-vid">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/7m16dFI1AF8?si=GsAIunsS8P1deyoL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="team">
+
+<div class="team-title">
+
+<h2>Our Team</h2>
+<p>Meet the brains behind the smooth running of DY Clothings</p>
+
+</div>
+
+<div class="our-team">
+
+<div class="team-card">
+<img src="image/man.jpg">
+<h2>Adeoye Daniel</h2>
+<p> CEO & Founder</p>
+
+<div class="font">
+<i class="fa-brands fa-linkedin"></i><i class="fa-brands fa-square-twitter"></i>
+
+</div>
+
+</div>
+
+
+<div class="team-card">
+<img src="image/woman.jpg">
+<h2>Johnson Feranmi</h2>
+<p> Head Designer</p>
+
+<div class="font">
+<i class="fa-brands fa-linkedin"></i><i class="fa-brands fa-square-twitter"></i>
+
+</div>
+
+</div>
+
+
+<div class="team-card">
+<img src="image/man2.jpg">
+<h2>Akinbile David</h2>
+<p> Productive Manager</p>
+
+<div class="font">
+<i class="fa-brands fa-linkedin"></i><i class="fa-brands fa-square-twitter"></i>
+
+</div>
+
+</div>
+
+
+<div class="team-card">
+<img src="image/woman2.jpg">
+<h2>Flourence Deborah </h2>
+<p> Head Marketer/Sales</p>
+
+<div class="font">
+<i class="fa-brands fa-linkedin"></i><i class="fa-brands fa-square-twitter"></i>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+
+
+<div class="footer">
+
+<div class="footer-top">
+
+<div class="footer-card">
+
+<h3><span>DY Clo</span>things</h3>
+<p>Nigeria’s leading provider of innovative fashion solutions, delivering reliable and sustainable services.</p>
+<i class="fa-brands fa-facebook"></i>
+<i class="fa-brands fa-twitter"></i>
+<i class="fa-brands fa-instagram"></i>
+<i class="fa-brands fa-youtube"></i>
+<i class="fa-brands fa-linkedin"></i>
+</div>
+
+<div class="footer-card">
+
+<h3><span>Quick</span> Links</h3>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="">Products</a></li>
+<li><a href="contact us.html">Contact</a></li>
+</ul>
+</div>
+
+<div class="footer-card">
+
+<h3><span>Prod</span>ucts</h3>
+<ul>
+<li><a href="product.html">Coorperate wears</a></li>
+<li><a href="product.html">Fashion Accessories</a></li>
+<li><a href="product.html">Jackets</a></li>
+<li><a href="product.html">Jerseys</a></li>
+<li><a href="product.html">Vests</a></li>
+</ul>
+
+</div>
+
+<div class="footer-card">
+
+<h3><span>News</span>letter</h3>
+<p>Subscribe for the latest products and offers.</p>
+
+<form>
+
+<input type="email" placeholder="Email" required><br>
+<button>Subscribe</button>
+
+</form>
+
+</div>
+</div>
+
+
+<div class="footer-down">
+
+<div class="line"></div>
+
+<p><i class="fa-solid fa-copyright"></i> 2025 DYCLOTHING. All Rights Reserved.| Designed with <i class="fa-solid fa-heart"></i> in Nigeria</p> 
+
+</div>
+
+</div>
+
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const navBar = document.querySelector('.nav-bar');
+  const headerText = document.querySelector('.header-text');
+  if (navBar && headerText) {
+    navBar.addEventListener('click', function() {
+      headerText.classList.toggle('active');
+    });
+  }
+});
+</script>
+
+
+</body>
+</html>
